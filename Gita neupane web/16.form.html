@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+
+    <style>
+        .input-error {
+            color: red;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>User Registration</h2>
+
+    <form name="registerForm" onsubmit="return validateForm()">
+
+        <label>Name:</label><br>
+        <input type="text" id="name" placeholder="Enter name">
+        <span id="error-name" class="input-error"></span>
+        <br><br>
+
+        <label>Phone:</label><br>
+        <input type="text" id="phone" placeholder="Enter phone">
+        <span id="error-phone" class="input-error"></span>
+        <br><br>
+
+        <label>Address:</label><br>
+        <input type="text" id="address" placeholder="Enter address">
+        <span id="error-address" class="input-error"></span>
+        <br><br>
+
+        <label>Email:</label><br>
+        <input type="text" id="email" placeholder="Enter email">
+        <span id="error-email" class="input-error"></span>
+        <br><br>
+
+        <label>DOB:</label><br>
+        <input type="date" id="dob">
+        <span id="error-dob" class="input-error"></span>
+        <br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <span id="error-gender" class="input-error"></span>
+        <br><br>
+
+        <label>Country:</label><br>
+        <select id="country">
+            <option value="">Select</option>
+            <option>Nepal</option>
+            <option>India</option>
+            <option>USA</option>
+        </select>
+        <span id="error-country" class="input-error"></span>
+        <br><br>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+    <script src="form-validation.js"></script>
+</body>
+</html>

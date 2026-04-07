@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+/* parent body */
+body{
+    background-color: #f2f2f2;
+    padding: 20px;
+}
+
+/* register & login box common */
+#register{
+    width: 45%;
+    float: left;
+    margin: 10px;
+    background-color: #ffffff;
+    border: 1px solid #000;
+    padding: 15px;
+}
+#login\ form {
+    width: 45%;
+    float: left;
+    margin: 10px;
+    background-color: #ffffff;
+    border: 1px solid #000;
+    padding: 15px;
+}
+#login\ form {
+    width: 45%;
+    float: lef}
+/* headings */
+h1{
+    text-align: center;
+    margin-bottom: 10px;
+    color: rgb(15, 112, 112);
+}
+h2{
+    text-align: center;
+    margin-bottom: 10px;
+    color: rgb(15,112,112);
+}
+
+/* form groups */
+.form-group{
+    margin-bottom: 10px;
+}
+
+/* inputs */
+input[type="text"],
+input[type="email"],
+input[type="password"]{
+    width: 100%;
+    padding: 6px;
+    border: 1px solid #000;
+}
+
+/* submit button */
+.button{
+    width: 100%;
+    padding: 8px;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+}
+
+/* radio spacing */
+input[type="radio"]{
+    margin-right: 5px;
+}
+
+/* clear float after forms */
+body::after{
+    content: "";
+    display: block;
+    clear: both;
+}

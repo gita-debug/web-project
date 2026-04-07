@@ -1,0 +1,61 @@
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Header & Footer */
+#header, #footer {
+    width: 100%;
+    text-align: center;
+    color: white;
+    padding: 20px;
+    font-size: 24px;
+}
+
+#header { background: teal; }
+#footer { background: black; }
+
+/* Row container */
+.row {
+    display: flex;
+    flex-wrap: wrap;  /* allow stacking in tablet/mobile */
+}
+
+/* Columns */
+#left, #main, #right {
+    padding: 40px 0;
+    text-align: center;
+    font-size: 18px;
+    color: white;
+    width: auto;
+}
+
+#left { background: lightcoral; }
+#main { background: lightgray; color: black; }
+#right { background: lightgreen; color: black; }
+
+/* ===== Desktop ≥1200px ===== */
+@media (min-width: 1200px) {
+    #left { flex: 20%; }
+    #main { flex: 60%; }
+    #right { flex: 20%; }
+}
+
+/* ===== Tablet 768px–1199px ===== */
+@media (min-width: 768px) and (max-width: 1199px) {
+    #main { flex: 100%; }
+    #left { flex: 50%; }
+    #right{ flex: 50%; }
+}
+
+/* ===== Mobile <768px ===== */
+@media (max-width: 767px) {
+    #left, #main, #right { flex: 100%; }
+}

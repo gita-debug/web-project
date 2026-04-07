@@ -1,0 +1,25 @@
+schedule {
+    border-collapse: collapse;
+    width: 100%;
+    text-align: center;
+}
+
+.schedule th,
+.schedule td {
+    border: 1px solid black;
+    padding: 6px;
+}
+
+.schedule th {
+    background-color: #e6e6e6;
+}
+
+.lunch {
+    background-color: #fff2cc;
+    font-weight: bold;
+}
+
+.noclass {
+    background-color: #f8d7da;
+    font-weight: bold;
+}

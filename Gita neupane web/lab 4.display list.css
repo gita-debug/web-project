@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    color: #007bff;
+    margin-bottom: 20px;
+}
+
+.faculty-list {
+    list-style-type: none; /* remove bullets for faculties */
+    padding-left: 0;
+}
+
+.faculty-list > li {
+    margin-bottom: 15px; /* space between faculties */
+}
+
+.faculty-list > li ol.programs {
+    padding-left: 20px; /* indent programs */
+}
+
+.faculty-list > li ol.programs li {
+    margin-bottom: 5px; /* space between programs */
+}

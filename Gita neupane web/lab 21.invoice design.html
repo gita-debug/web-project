@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice Layout</title>
+    <link rel="stylesheet" href="lab 21.invoice design.css">
+</head>
+<body>
+    <div class="invoice-container">
+        <div class="top-bar"></div>
+
+        <header>
+            <div class="company-info">
+                <div class="logo-circle">LOGO</div>
+                <div class="company-details">
+                    <h1>&lt;Your Company Name&gt;</h1>
+                    <p>&lt;Your address&gt;</p>
+                    <p>&lt;Your contact details&gt;</p>
+                </div>
+            </div>
+            <div class="invoice-meta">
+                <h2 class="invoice-title">INVOICE</h2>
+                <div class="meta-field"><span>DATE</span></div>
+                <div class="meta-field"><span>INVOICE NO.</span></div>
+            </div>
+        </header>
+
+        <div class="payment-terms">
+            &lt;Payment terms (due on receipt, due in X days)&gt;
+        </div>
+
+        <section class="billing-details">
+            <div class="bill-to">
+                <h3>BILL TO</h3>
+                <p>&lt;Contact Name&gt;</p>
+                <p>&lt;Client Company Name&gt;</p>
+                <p>&lt;Address&gt;</p>
+                <p>&lt;Phone&gt;</p>
+                <p>&lt;Email&gt;</p>
+            </div>
+            <div class="ship-to">
+                <h3>SHIP TO</h3>
+                <p>&lt;Name / Dept&gt;</p>
+                <p>&lt;Client Company Name&gt;</p>
+                <p>&lt;Address&gt;</p>
+                <p>&lt;Phone&gt;</p>
+            </div>
+        </section>
+
+        <table class="items-table">
+            <thead>
+                <tr>
+                    <th class="desc">DESCRIPTION</th>
+                    <th>QTY</th>
+                    <th>UNIT PRICE</th>
+                    <th>TOTAL</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>&nbsp;</td><td></td><td></td><td>0.00</td></tr>
+                <tr class="even"><td>&nbsp;</td><td></td><td></td><td>0.00</td></tr>
+                <tr><td>&nbsp;</td><td></td><td></td><td>0.00</td></tr>
+                <tr class="even"><td>&nbsp;</td><td></td><td></td><td>0.00</td></tr>
+                <tr><td>&nbsp;</td><td></td><td></td><td>0.00</td></tr>
+                <tr class="even"><td>&nbsp;</td><td></td><td></td><td>0.00</td></tr>
+            </tbody>
+        </table>
+
+        <div class="footer-section">
+            <div class="remarks">
+                <p>Remarks / Payment Instructions:</p>
+            </div>
+            <div class="totals">
+                <table>
+                    <tr><td>SUBTOTAL</td><td>0.00</td></tr>
+                    <tr><td>DISCOUNT</td><td>0.00</td></tr>
+                    <tr><td>SUBTOTAL LESS DISCOUNT</td><td>0.00</td></tr>
+                    <tr><td>TAX RATE</td><td>0.00%</td></tr>
+                    <tr><td>TOTAL TAX</td><td>0.00</td></tr>
+                    <tr><td>SHIPPING/HANDLING</td><td>0.00</td></tr>
+                    <tr class="balance-due">
+                        <td>Balance Due</td>
+                        <td class="balance-box">$ -</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="bottom-bar"></div>
+    </div>
+</body>
+</html>

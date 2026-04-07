@@ -1,0 +1,25 @@
+body{
+    background-color: rgb(188, 233, 115);
+    color: black;
+    text-transform: capitalize;
+    text-align: center;
+}
+@media screen and (max-width:450px)
+{
+    h1{
+        font-size: 20 px;
+    }
+}
+    @media screen and (max-width:500px)
+    {
+        body{
+            background-color: beige;
+            color: brown;
+            text-transform: uppercase;
+            text-align: center;
+
+        }
+        p {
+                 text-transform: none;
+        }
+    }

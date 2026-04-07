@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    background: #333;
+}
+
+.navbar ul li {
+    position: relative;
+}
+
+.navbar ul li a,
+.service-btn {
+    display: block;
+    padding: 20px 40px;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.navbar ul li a:hover,
+.service-btn:hover {
+    background: #555;
+    
+}
+
+/* Hide checkbox */
+#toggle {
+    display: none;
+}
+
+/* 🔴 DEFAULT HIDE (yo sabai bhanda important line ho) */
+.dropdown-content {
+    display: none;
+    position:absolute;
+    top: 100%;
+    left: 0;
+    background: #333;
+    width: 150px;
+}
+
+/* Show only when clicked */
+#toggle:checked ~ .dropdown-content {
+    display: block;
+}
+
+.dropdown-content li a {
+    padding: 15px 20px;
+    display: block;
+}

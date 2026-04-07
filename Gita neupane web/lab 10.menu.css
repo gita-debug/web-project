@@ -1,0 +1,25 @@
+body {
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            display: flex;          
+            align-items: center;    
+            gap: 10px;             
+            background-color: #d8d113;
+            padding: 10px 20px;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            color:black;
+            font-weight: bold;
+        }
+
+        .navbar a.active {
+            color: #1a33c1;
+        }
+
+        .separator {
+            color: #666;
+        }

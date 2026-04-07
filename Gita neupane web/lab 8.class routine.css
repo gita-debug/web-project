@@ -1,0 +1,29 @@
+body{
+    font-family: Arial;
+    font-size: 12px;
+}
+h1,h2,h3,h4{
+    text-align:center;
+    margin:5px;
+}
+table {
+    width:20%;
+    margin:auto;
+    border-collapse: collapse; 
+    font-size: 12px;
+}
+
+td,th {
+    border: 1px solid black;
+    padding: 4px;
+    text-align: center;
+    background-color: rgb(205, 210, 208);
+    color: blue;
+    width: 25%;
+}
+
+.break {
+    background-color: #e12727;
+    font-weight: bold;
+    color: white;
+}

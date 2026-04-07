@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    height: 90vh;
+    margin: 20px auto;
+    border: 2px solid black;
+}
+.row {
+    display: flex;
+    flex: 1;
+}
+.area {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: #000;
+    border: 1px solid white; 
+}
+.area1 {
+    background-color: #f4b183;
+    flex: 1;
+}
+.area2, .area3 {
+    flex: 1;
+}
+.area2 { background-color: #7ea6c2; }
+.area3 { background-color: #78c69c; }
+.area4, .area5, .area6 {
+    flex: 1;
+}
+.area4 { background-color: #d98880; }
+.area5 { background-color: #f7dc6f; }
+.area6 { background-color: #a29bce; }

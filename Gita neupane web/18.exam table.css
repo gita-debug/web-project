@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+.marks-table {
+    border-collapse: collapse;
+    margin: 20px auto;
+    width: 50%;
+}
+
+.marks-table th,
+.marks-table td {
+    border: 1px solid #000;
+    padding: 8px 12px;
+    text-align: center;
+}
+
+.marks-table th {
+    font-weight: bold;
+}
